@@ -1,0 +1,17 @@
+{
+  "app": "SMC",
+  "defaultPort": 4720,
+  "cwd": ".",
+  "serve": [
+    "python3",
+    "-m",
+    "http.server",
+    "{port}",
+    "--bind",
+    "127.0.0.1"
+  ],
+  "basePath": "/",
+  "readyPath": "/mainPage.html",
+  "readyIncludes": "CocaCola",
+  "env": {}
+}

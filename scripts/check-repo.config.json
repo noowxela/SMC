@@ -1,0 +1,8 @@
+{
+  "localRefs": [
+    {
+      "files": "\\.(html?|css)$"
+    }
+  ],
+  "custom": "scripts/check-repo.custom.mjs"
+}
